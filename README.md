@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi there, I'm Nabil Nufail 👋
+# Nabil Nufail
 
-### Data Scientist | Data Analyst Intern | ML & NLP Practitioner
+### Data Scientist | Data Analyst Intern | Machine Learning & NLP Practitioner
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mnabilp-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mnabilp/)
 [![GitHub](https://img.shields.io/badge/GitHub-mnabilp-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mnabilp)
@@ -12,45 +12,45 @@
 
 ---
 
-## 🧑‍💻 About Me
+## About
 
-I'm an **Informatics graduate (GPA 3.92/4.00)** with a solid foundation in **Data Science and Machine Learning**. My journey started with undergraduate thesis research in NLP sentiment analysis and classification algorithms, then grew through an intensive full-time **Data Science Bootcamp at Hacktiv8** (graduated 89.41/100).
+I am an **Informatics graduate (GPA 3.92/4.00)** with a strong foundation in **Data Science and Machine Learning**. My academic work began with undergraduate thesis research on Natural Language Processing (NLP) sentiment analysis and classification algorithms, followed by an intensive full-time **Data Science Bootcamp at Hacktiv8** (final score: 89.41/100).
 
-Today I work as a **Data Analyst Intern at PT Brighty Global Sinergi**, building ETL pipelines, API integrations, and reconciliation workflows across a multi-platform advertising and e-commerce ecosystem. I love turning raw data into reliable, automated, decision-ready insights.
+Currently, I serve as a **Data Analyst Intern at PT Brighty Global Sinergi**, where I design ETL pipelines, develop API integrations, and manage data reconciliation workflows across a multi-platform digital advertising and e-commerce ecosystem. My focus is on transforming raw data into reliable, automated, and decision-ready insights.
 
 ```python
 nabil = {
     "name"        : "Nabil Nufail",
     "location"    : "Jakarta, Indonesia",
-    "background"  : "Informatics (S.Kom), UPN Veteran Jakarta",
-    "currently"   : "Data Analyst Intern @ PT Brighty Global Sinergi",
-    "focus"       : ["Data Engineering (ETL)", "Machine Learning", "NLP"],
+    "background"  : "Bachelor of Computer Science (S.Kom), UPN Veteran Jakarta",
+    "currently"   : "Data Analyst Intern at PT Brighty Global Sinergi",
+    "focus"       : ["Data Engineering (ETL)", "Machine Learning", "Natural Language Processing"],
     "bootcamp"    : "Hacktiv8 — Full-time Data Science",
-    "goal"        : "Turn data into actionable insights 🚀"
+    "objective"   : "Transform data into actionable insights"
 }
 ```
 
 ---
 
-## 💼 Experience
+## Experience
 
 ### Data Analyst Intern — PT Brighty Global Sinergi
 *Bekasi, Indonesia · Jul 2026 – Present*
 
-Managing data architecture, automation, and reconciliation across a multi-platform digital advertising and e-commerce ecosystem (Meta Ads, TikTok Ads, Shopee Ads, and consignment sales).
+Manage data architecture, workflow automation, and reconciliation across a multi-platform digital advertising and e-commerce ecosystem (Meta Ads, TikTok Ads, Shopee Ads, and consignment operations).
 
-- 🗄️ **Database design:** normalized the Meta Ads database to **Fifth Normal Form (5NF)**.
-- ⚙️ **Workflow automation:** built automated **n8n** ETL workflows for data upserts, demographic breakdowns, and cross-platform reporting to Google Sheets.
-- 🔌 **API integrations:** built an **n8n workflow on the Shopee Open Platform API** (OAuth, automatic token refresh, HMAC-signed requests) that exports order **details, logistics, and finance (escrow)** data, plus returns, into PostgreSQL raw tables and materialized views with idempotent upserts. Also integrated the **Logspace API** and automated scheduled exports.
-- 🔄 **Backfill & reconciliation:** led multi-month backfills and imports of order, payout, wallet, ads, and affiliate data from **Shopee, TikTok, and Lazada**, and reconciled finance data (down payments and tax).
-- ✅ **Data validation:** validated that dashboards and analytics data (inventory movement, stock warehouse, marketplace wallet/payout) match their source systems with no missing records.
-- 📊 **Dashboarding:** built a seller-acquisition dashboard tracking seller database coverage, PIC distribution, response rate, listing trends, and top areas.
+- **Database Design:** Normalized the Meta Ads database schema to **Fifth Normal Form (5NF)**.
+- **Workflow Automation:** Developed automated **n8n** ETL workflows for data upserts, demographic breakdowns, and cross-platform reporting into Google Sheets.
+- **API Integrations:** Engineered an **n8n workflow integrating the Shopee Open Platform API** (implementing OAuth, automatic token refresh, and HMAC-signed requests) to export order **details, logistics, and financial (escrow)** records, alongside returns data, into PostgreSQL raw tables and materialized views using idempotent upserts. Integrated the **Logspace API** and automated scheduled data exports.
+- **Backfill & Reconciliation:** Led multi-month historical backfills and data ingestion for orders, payouts, wallets, advertising, and affiliate metrics across **Shopee, TikTok, and Lazada**, and reconciled financial records including down payments and tax liabilities.
+- **Data Validation:** Verified data integrity across dashboards and analytical tables (inventory movement, warehouse stock, and marketplace wallets/payouts) to ensure complete alignment with source systems.
+- **Dashboard Development:** Built a seller-acquisition dashboard monitoring seller database coverage, Person-in-Charge (PIC) distribution, response rates, listing trends, and top-performing regions.
 
 ---
 
-## 🛠️ Tech Stack
+## Technical Stack
 
-### Languages
+### Programming Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -65,7 +65,7 @@ Managing data architecture, automation, and reconciliation across a multi-platfo
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 
-### Data Science & ML
+### Data Science & Machine Learning
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
@@ -73,7 +73,7 @@ Managing data architecture, automation, and reconciliation across a multi-platfo
 ![XGBoost](https://img.shields.io/badge/XGBoost-017CEE?style=flat-square&logoColor=white)
 ![LightGBM](https://img.shields.io/badge/LightGBM-02A676?style=flat-square&logoColor=white)
 
-### Visualization & Apps
+### Data Visualization & Applications
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 ![Kibana](https://img.shields.io/badge/Kibana-005571?style=flat-square&logo=kibana&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
@@ -81,7 +81,7 @@ Managing data architecture, automation, and reconciliation across a multi-platfo
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-### Cloud & Tools
+### Cloud & Developer Tools
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
@@ -90,52 +90,52 @@ Managing data architecture, automation, and reconciliation across a multi-platfo
 
 ---
 
-## 🔬 Areas of Expertise
+## Areas of Expertise
 
-| Domain | Skills |
+| Domain | Competencies |
 |---|---|
-| 📊 **Data Analysis** | EDA, Statistical Analysis, Feature Engineering, Dashboarding |
-| 🔧 **Data Engineering** | ETL Pipelines, API Integration, Database Normalization (5NF), Backfill & Reconciliation |
-| 🤖 **Machine Learning** | Classification, Regression, Clustering |
-| 🗣️ **NLP** | Sentiment Analysis, Text Classification |
-| 🐘 **Big Data** | PySpark, Distributed Computing |
-| ☁️ **Deployment** | REST APIs, Docker, AWS, Streamlit, Hugging Face |
+| **Data Analysis** | Exploratory Data Analysis (EDA), Statistical Analysis, Feature Engineering, Dashboard Development |
+| **Data Engineering** | ETL Pipelines, API Integration, Database Normalization (5NF), Data Backfill & Reconciliation |
+| **Machine Learning** | Classification, Regression, Clustering |
+| **Natural Language Processing** | Sentiment Analysis, Text Classification |
+| **Big Data** | PySpark, Distributed Computing |
+| **Deployment** | REST APIs, Docker, AWS, Streamlit, Hugging Face |
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 💳 [RiskBeacon — Credit Risk Probability](https://github.com/mnabilp/RiskBeacon-credit-risk-probability)
-> Hacktiv8 final project: a full-stack credit risk scoring system, built with a cross-functional team, that predicts loan default probability using TensorFlow, LightGBM, and XGBoost, orchestrated with Airflow and Docker, and deployed with Streamlit.
+### [RiskBeacon — Credit Risk Probability](https://github.com/mnabilp/RiskBeacon-credit-risk-probability)
+> Hacktiv8 capstone project: an end-to-end credit risk scoring system developed with a cross-functional team to predict loan default probability using TensorFlow, LightGBM, and XGBoost, orchestrated via Apache Airflow and Docker, and deployed with Streamlit.
 
-### 🛫 [Airlines Customer Satisfaction Analysis](https://github.com/mnabilp/Airlines-Customer-Satisfaction-Analysis)
-> ETL pipeline orchestrated with **Apache Airflow** in a **Dockerized** environment, transforming and loading airline survey data, with analytics monitoring in **Kibana**.
+### [Airlines Customer Satisfaction Analysis](https://github.com/mnabilp/Airlines-Customer-Satisfaction-Analysis)
+> Automated ETL pipeline orchestrated with **Apache Airflow** within a **Dockerized** environment to transform and load airline survey datasets, paired with operational monitoring in **Kibana**.
 
-### 💻 [Computer Price Prediction](https://github.com/mnabilp/Computer-Price-Prediction)
-> Regression model (Scikit-Learn, XGBoost, Feature-Engine) that predicts computer prices from hardware specifications, deployed with Streamlit on Hugging Face.
+### [Computer Price Prediction](https://github.com/mnabilp/Computer-Price-Prediction)
+> Regression model built with Scikit-Learn, XGBoost, and Feature-Engine to estimate computer pricing based on hardware specifications, deployed via Streamlit on Hugging Face.
 
-### 🚲 London Bikeshare Analysis
-> Tableau dashboard analyzing London bikeshare data (August 2023) to support bikeshare management optimization.
+### London Bikeshare Analysis
+> Interactive Tableau dashboard analyzing London bikeshare usage data (August 2023) to support fleet and operational optimization.
 
-### 🌾 [Rice Type Classification with PySpark](https://github.com/mnabilp/pyspark-rice-type-classification)
-> Distributed machine learning pipeline using **PySpark** for large-scale agricultural data classification.
+### [Rice Type Classification with PySpark](https://github.com/mnabilp/pyspark-rice-type-classification)
+> Distributed machine learning pipeline utilizing **PySpark** for large-scale agricultural classification.
 
-### 🌐 [REST API Deployment](https://github.com/mnabilp/restapi)
-> Implementation and deployment of a production-ready REST API built with Python.
-
----
-
-## 🎓 Education & Certifications
-
-- 🎓 **Hacktiv8 Full-Time Data Science Bootcamp** — Graduate (89.41/100), Jan–Apr 2026
-- 🎓 **B.Comp.Sci., Universitas Pembangunan Nasional Veteran Jakarta** — GPA 3.92/4.00, 2019–2024
-- 📱 **Dicoding Android Developer Path (MSIB Kampus Merdeka)** — 2022
-- 📜 HackerRank **SQL (Intermediate)** and **Python (Basic)** — May 2026
-- 📜 **British Airways Data Science Job Simulation** (Forage) — Jul 2026
+### [REST API Deployment](https://github.com/mnabilp/restapi)
+> Architecture and deployment of a production-ready REST API built with Python.
 
 ---
 
-## 📈 GitHub Stats
+## Education & Certifications
+
+- **Hacktiv8 Full-Time Data Science Bootcamp** — Graduate (89.41/100), Jan–Apr 2026
+- **Bachelor of Computer Science (B.Comp.Sci.), Universitas Pembangunan Nasional Veteran Jakarta** — GPA 3.92/4.00, 2019–2024
+- **Dicoding Android Developer Path (MSIB Kampus Merdeka)** — 2022
+- **HackerRank Certifications:** SQL (Intermediate) and Python (Basic) — May 2026
+- **British Airways Data Science Job Simulation** (Forage) — Jul 2026
+
+---
+
+## GitHub Statistics
 
 <div align="center">
 
@@ -146,18 +146,18 @@ Managing data architecture, automation, and reconciliation across a multi-platfo
 
 ---
 
-## 📚 Currently Exploring
+## Current Focus Areas
 
-- 🔁 Production-grade data pipelines and workflow orchestration (n8n, Airflow)
-- 🧠 Deep Learning architectures (LSTMs, Transformers)
-- 🚀 MLOps & model deployment pipelines
-- 📡 Real-time data streaming & analytics
+- Production-grade data pipelines and workflow orchestration (n8n, Apache Airflow)
+- Deep Learning architectures (LSTMs, Transformers)
+- MLOps and automated model deployment pipelines
+- Real-time data streaming and analytics
 
 ---
 
 <div align="center">
 
-### 💬 Let's connect and build something data-driven together!
+### Open to professional inquiries, collaborations, and data-driven initiatives.
 
 [![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mnabilp/)
 
